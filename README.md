@@ -40,4 +40,4 @@ Os projetos abaixo nasceram de problemas reais do meu trabalho e foram **reescri
 - **Dados fictícios com problemas plantados**: os geradores criam duplicidades, divergências e exceções de propósito, e os testes provam que as análises as encontram.
 
 ## Contato
-[LinkedIn](https://www.linkedin.com/in/gabriel-ant%C3%B4nio-ribeiro-017808210)
+[LinkedIn](https://www.linkedin.com/in/gabriel-antonio-ribeiro)
